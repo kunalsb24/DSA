@@ -3,8 +3,9 @@ using namespace std;
 
 // 2. B.F.S on disconnected graphs.
 
-void BFS(vector<int> adj[], int s, bool visited[]) 
-{ 	queue<int>  q;
+void BFS(vector<int> adj[], int s, bool visited[]) { 	
+	
+	queue<int>  q;
 	
 	visited[s] = true; 
 	q.push(s); 

@@ -41,6 +41,7 @@ int main()
 	addEdge(adj,2,3); 
 	addEdge(adj,0,2); 
 	addEdge(adj,1,3);
+	
     int dist[V];
     for(int i=0;i<V;i++){
         dist[i]=INT_MAX;
